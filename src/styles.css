@@ -607,4 +607,4 @@ body {
 }
 
 a { color: var(--verde-bandeira); }
-::placeholder { color: #43304a; opacity: 1; }
+::placeholder { color: var(--tinta-suave); opacity: 1; }
