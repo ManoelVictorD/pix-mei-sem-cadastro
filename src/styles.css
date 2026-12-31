@@ -81,12 +81,12 @@
   --papel-cartao: #fffdf9;
   --etiqueta: #fdeeda;
   --tinta: #14231a;
-  --tinta-suave: #5c4763;
+  --tinta-suave: #43304a;
   --verde-bandeira: #14532d;
   --verde-bandeira-clara: #f3e8f7;
-  --coral: #b91c1c;
+  --coral: #991b1b;
   --coral-fundo: #fbe9e2;
-  --menta: #0f766e;
+  --menta: #0a5c55;
   --menta-fundo: #e2f2e9;
   --dourado: #7a4d00;
   --dourado-fundo: #fdf0d0;
@@ -605,3 +605,6 @@ body {
 }
 
 }
+
+a { color: var(--verde-bandeira); }
+::placeholder { color: #43304a; opacity: 1; }
