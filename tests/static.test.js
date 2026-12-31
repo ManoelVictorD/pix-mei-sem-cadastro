@@ -27,7 +27,7 @@ describe('trava estática do nascimento', () => {
     expect(css).toContain('--tinta: #14231a');
     expect(css).toContain('--verde-bandeira: #14532d');
     expect(css).toContain('--coral: #991b1b');
-    expect(css).toContain('--menta: #0f766e');
+    expect(css).toContain('--menta: #0a5c55');
     expect(css.toLowerCase()).not.toContain('#0a1628');
     expect(css.toLowerCase()).not.toContain('#00d4b8');
     expect(css.toLowerCase()).not.toContain('#ffb020');
