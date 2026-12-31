@@ -1,7 +1,7 @@
 {
   "description": "Confira se a mensagem do falso Pix MEI e golpe: sem cadastro aberto, sem taxa e sem dado bancario, sinal por sinal com fonte e data, lista do que fazer e texto pronto para alertar. PWA offline, tudo local, sem pedir senha.",
   "devDependencies": {
-    "@stryker-mutator/core": "^10.1.1",
+    "@stryker-mutator/core": "^10.2.0",
     "@stryker-mutator/vitest-runner": "^10.1.1",
     "@vitest/coverage-v8": "^5.1.2",
     "axe-core": "^4.14.1",
