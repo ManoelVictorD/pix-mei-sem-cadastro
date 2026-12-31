@@ -42,7 +42,7 @@ export const URL_EXEMPLO = `${URL_BASE}?exemplo=1`;
 export async function fixarDataDeTeste(pagina) {
   await pagina.addInitScript(() => {
     const Real = Date;
-    const fixo = new Real('2026-12-22T15:00:00Z').getTime();
+    const fixo = new Real('2026-12-31T15:00:00Z').getTime();
     class DataFixa extends Real {
       constructor(...args) { super(...(args.length ? args : [fixo])); }
       static now() { return fixo; }

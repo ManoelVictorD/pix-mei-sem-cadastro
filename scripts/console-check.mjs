@@ -1,5 +1,5 @@
 // console-check.mjs - console totalmente silencioso (baseline A39).
-// Carrega o app, roda o fluxo principal (exemplo dentro do prazo, salvar,
+// Carrega o app, roda o fluxo principal (exemplo de golpe, salvar,
 // abrir salvo) e FALHA se houver qualquer mensagem de console
 // (log/info/warning/error), pageerror ou requisição própria falha.
 // Uso: node scripts/console-check.mjs [url]
@@ -23,7 +23,7 @@ try {
   await pagina.click('#botao-exemplo');
   await pagina.waitForSelector('.veredito-cartao');
   const veredito = await pagina.textContent('.veredito-titulo');
-  if (!veredito.includes('DENTRO DO PRAZO')) mensagens.push(`veredito inesperado: ${veredito}`);
+  if (!veredito.includes('E GOLPE')) mensagens.push(`veredito inesperado: ${veredito}`);
   await pagina.click('text=Salvar esta conferência');
   await pagina.waitForSelector('.salvo');
   await pagina.click('.salvo >> text=Abrir');
