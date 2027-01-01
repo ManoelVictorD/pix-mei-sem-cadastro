@@ -66,9 +66,13 @@ describe('trava estática do nascimento', () => {
   });
 
   it('canário A49 presente no README e no THREAT-MODEL (sem acessar)', () => {
-    const padrao = /https:\/\/(?:[a-z0-9]+\.canarytokens\.com\/|canarytokens\.com\/terms\/traffic\/[a-z0-9]+\/contact\.php)/;
+    const padrao = /(?:^|\s)(https:\/\/(?:[a-z0-9]+\.canarytokens\.com\/|canarytokens\.com\/terms\/traffic\/[a-z0-9]+\/contact\.php))(?=\s|$)/m;
     expect(ler('README.md')).toMatch(padrao);
     expect(ler('THREAT-MODEL.md')).toMatch(padrao);
+    // Regressao do alerta CodeQL js/regex/missing-regexp-anchor: a URL do
+    // canario embutida em host arbitrario nao pode casar com o padrao.
+    expect('https://evil.example/?u=https://abc.canarytokens.com/').not.toMatch(padrao);
+    expect('https://abc.canarytokens.com.evil.example/').not.toMatch(padrao);
   });
 });
 
